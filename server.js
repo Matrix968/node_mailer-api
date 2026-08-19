@@ -229,7 +229,7 @@ app.post("/resend-code", async (req, res) => {
     await user.save();
 
     await transporter.sendMail({
-      from: `"Your App Name" <${process.env.EMAIL_USER}>`,
+      from: ` <${process.env.EMAIL_USER}>`,
       to: email,
       subject: "New verification code",
       html: `
